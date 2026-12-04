@@ -1,12 +1,12 @@
 {
-    "version": "0.2.7",
+    "version": "0.3.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/lytecache/lytecache-cli/releases/download/v0.2.7/lytecache_0.2.7_windows_amd64.zip",
+            "url": "https://github.com/lytecache/lytecache-cli/releases/download/v0.3.0/lytecache_0.3.0_windows_amd64.zip",
             "bin": [
                 "lytecache.exe"
             ],
-            "hash": "232acfbc6c61ddb1de641b3622a6a46f8651de2d304cd12298584c8ca44ba910"
+            "hash": "047e4a993b5f3aee4cbe26c93af436a9d6908e376c9bde61fe98172aab317c9f"
         }
     },
     "homepage": "https://lytecache.github.io/lytecache",
